@@ -4,11 +4,11 @@
   <img src="AR_VR.gif" alt="360° panoramic / ERP computer vision" width="420" />
 </p>
 
-**360° / equirectangular (ERP) panoramic computer vision** · latitude-aware attention · semantic / referring / open-vocabulary segmentation · crowd counting · remote sensing · space-target perception.
+**Computer vision** · omnidirectional vision · equirectangular projection (ERP) · panoramic images · semantic segmentation · open-vocabulary segmentation · referring image segmentation · crowd counting · remote sensing · synthetic aperture radar (SAR) · space target detection · edge computing · latitude-aware attention.
 
 PhD (Doctor) in Computer Science & Technology, [University of Science and Technology of China (USTC)](https://en.ustc.edu.cn/). Advisor: Prof. Yanyong Zhang. Thesis: *Exploring Segmentation in Panoramic Vision Using Attention Mechanisms*.
 
-[Website](https://aiguo112.github.io/) · [CV (PDF)](https://aiguo112.github.io/CV_Ghulam_Arbi.pdf) · [Publication list](https://aiguo112.github.io/Publication_List_Ghulam_Arbi.pdf) · [ORCID](https://orcid.org/0009-0002-7365-0293) · [LinkedIn](https://www.linkedin.com/in/arbiarbii) · Email: arbi@mail.ustc.edu.cn
+[Website](https://aiguo112.github.io/) · [CV (PDF)](https://aiguo112.github.io/CV_Ghulam_Arbi.pdf) · [Publication list](https://aiguo112.github.io/Publication_List_Ghulam_Arbi.pdf) · [IEEE Xplore](https://ieeexplore.ieee.org/author/312325847691855) · [ORCID](https://orcid.org/0009-0002-7365-0293) · [LinkedIn](https://www.linkedin.com/in/arbiarbii/) · [GitHub](https://github.com/aiguo112) · Email: arbi@mail.ustc.edu.cn
 
 **10 papers accepted · 5 under review · 3 public panoramic benchmarks**
 

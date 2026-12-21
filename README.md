@@ -10,7 +10,7 @@ PhD (Doctor) in Computer Science & Technology, [University of Science and Techno
 
 [Website](https://aiguo112.github.io/) · [CV (PDF)](https://aiguo112.github.io/CV_Ghulam_Arbi.pdf) · [Publication list](https://aiguo112.github.io/Publication_List_Ghulam_Arbi.pdf) · [IEEE Xplore](https://ieeexplore.ieee.org/author/312325847691855) · [ORCID](https://orcid.org/0009-0002-7365-0293) · [LinkedIn](https://www.linkedin.com/in/arbiarbii/) · [GitHub](https://github.com/aiguo112) · Email: arbi@mail.ustc.edu.cn
 
-**10 papers accepted · 5 under review · 3 public panoramic benchmarks**
+**11 papers accepted · 5 under review · 3 public panoramic benchmarks**
 
 <p align="left">
   <a href="https://github.com/aiguo112"><img src="https://komarev.com/ghpvc/?username=aiguo112&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" /></a>
@@ -57,9 +57,9 @@ Latitude-aware density maps for 360° ERP crowd counting.
 
 ---
 
-## Publications (15)
+## Publications (16)
 
-### Accepted (10)
+### Accepted (11)
 
 1. Beyond Perspective: Latitude-Aware Crowd Counting in Equirectangular Panoramic Imagery — **PRICAI 2026** · [code](https://github.com/aiguo112/PanoCount360)
 2. Text-Steered Modality Routing for Annotation-Free Open-Vocabulary SAR-Optical Segmentation — **ICAIMS 2026**
@@ -71,14 +71,15 @@ Latitude-aware density maps for 360° ERP crowd counting.
 8. HemaFormer: Report-Supervised Multi-Task Learning for Anemia and RBC Morphology on AneRBC — **AMICT 2026** (coauthor) · [code](https://github.com/aiguo112/HemaFormer)
 9. The Cost Model Is the Bottleneck: Per-Tile Split Allocation for 360° Segmentation with Measured Network Latency — **IEEE CSCloud 2026** · [code](https://github.com/aiguo112/omnisplit360)
 10. OmniOrbit: Advancing Space Situational Awareness with a Multi-Task 360° Vision Benchmark — **ACM Multimedia Asia 2026** · [code](https://github.com/aiguo112/OmniOrbit)
+11. PanoActor: Person-Centric Action Recognition in 360° Panoramic Videos — **FG 2027** · [code](https://github.com/aiguo112/PanoActor360)
 
 ### Under review (5)
 
-11. PanoDive360: A Novel Equirectangular Projection Dataset and Enhanced Attention Mechanism for Underwater 360-Degree Multiclass Semantic Segmentation — **ACM Multimedia Asia** · [code](https://github.com/aiguo112/PanoDive360)
-12. ERP-SegFormer: Feature Recalibration for Outdoor Panoramic Image Segmentation with Squeeze-and-Excitation Block — **ACM Multimedia Asia**
-13. Phenological Contrast: A Geography-Agnostic Prior for Cross-Geography Field Boundary Segmentation — **IEEE JSTARS** · [code](https://github.com/aiguo112/tcbm-field-boundary-segmentation)
-14. Tinyship-Fingerprint: Compact Open-Set Individual Vessel Identification from Underwater Acoustic Emissions — **ICASSP 2027** · [code](https://github.com/aiguo112/tinyship)
-15. When Contextual Evidence Conflicts: Causal Localization of Order-Sensitive Evidence Selection in LLMs — **ECIR 2027** · [code](https://github.com/aiguo112/when-contextual-evidence-conflicts)
+12. PanoDive360: A Novel Equirectangular Projection Dataset and Enhanced Attention Mechanism for Underwater 360-Degree Multiclass Semantic Segmentation — **ACM Multimedia Asia** · [code](https://github.com/aiguo112/PanoDive360)
+13. ERP-SegFormer: Feature Recalibration for Outdoor Panoramic Image Segmentation with Squeeze-and-Excitation Block — **ACM Multimedia Asia**
+14. Phenological Contrast: A Geography-Agnostic Prior for Cross-Geography Field Boundary Segmentation — **IEEE JSTARS** · [code](https://github.com/aiguo112/tcbm-field-boundary-segmentation)
+15. Tinyship-Fingerprint: Compact Open-Set Individual Vessel Identification from Underwater Acoustic Emissions — **ICASSP 2027** · [code](https://github.com/aiguo112/tinyship)
+16. When Contextual Evidence Conflicts: Causal Localization of Order-Sensitive Evidence Selection in LLMs — **ECIR 2027** · [code](https://github.com/aiguo112/when-contextual-evidence-conflicts)
 
 ---
 
@@ -98,6 +99,7 @@ Latitude-aware density maps for 360° ERP crowd counting.
 | [SA-RSRefSeg](https://github.com/aiguo112/SA-RSRefSeg) | Referring remote-sensing segmentation · PRCV 2026 |
 | [OmniOrbit](https://github.com/aiguo112/OmniOrbit) | Multi-task 360° SSA benchmark · ACM MMAsia 2026 |
 | [omnisplit360](https://github.com/aiguo112/omnisplit360) | Edge–cloud per-tile split · IEEE CSCloud 2026 |
+| [PanoActor360](https://github.com/aiguo112/PanoActor360) | Person-centric action recognition in 360° panoramic video · FG 2027 |
 
 ---
 
